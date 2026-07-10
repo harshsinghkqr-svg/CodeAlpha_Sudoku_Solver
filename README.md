@@ -12,10 +12,10 @@ C++
 Recursion & Backtracking
 
 # Run Locally
-git clone https://github.com/yourusername/sudoku-solver.git
 cd sudoku-solver
 g++ main.cpp -o sudoku
 ./sudoku
+
 
 
 
